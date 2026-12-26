@@ -1,8 +1,6 @@
 # History_Blog_Site
 
-this is a simple home for a fictional website called Herodote, focused on World History articles and developed with HMTL and CSS. The purpose of it was just for practicing Backend (HTML and CSS), therefore the project is static.
-I may add Javascript features in the future to support a login system.
+este é um site simples para um site fictício chamado Herodote, focado em artigos de História Mundial e desenvolvido com HTML e CSS. O objetivo era apenas praticar Backend (HTML e CSS), portanto o projeto é estático.
 
-
-- To execute:	
-  The most easy way is downloading and extracting the ZIP file. Then, open the Index HTML file in any browser.
+- Para executar:
+A maneira mais fácil é baixar e extrair o arquivo ZIP. Em seguida, abra o arquivo Index HTML em qualquer navegador.
